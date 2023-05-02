@@ -12,7 +12,7 @@ Most Australians are unhealthy, partly caused by poor diets that exacerbate heal
 
 
 
-## Sections
+## Wiki sections
 1. [Background](https://github.com/MengLinMaker/Grocery-Suggester/wiki/Background)
 2. [Requirement](https://github.com/MengLinMaker/Grocery-Suggester/wiki/Requirement)
 3. [Architecture](https://github.com/MengLinMaker/Grocery-Suggester/wiki/Architecture)
