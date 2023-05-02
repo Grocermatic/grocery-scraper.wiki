@@ -7,4 +7,5 @@ Most Australians are unhealthy, partly caused by poor diets that exacerbate heal
 Some barriers to healthy eating:
 * Perceived high price of healthy foods.
 * Cooking healthy may be time consuming.
+* Culture of eating out associated with poor nutritional intake.
 * Cravings.
