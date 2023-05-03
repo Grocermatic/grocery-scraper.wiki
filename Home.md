@@ -8,6 +8,8 @@ Most Australians are unhealthy, partly caused by poor diets that exacerbate heal
 * Cravings.
 
 
+&nbsp;
+
 
 ## Sections
 1. [Background](https://github.com/MengLinMaker/Grocery-Suggester/wiki/1.-Background)
